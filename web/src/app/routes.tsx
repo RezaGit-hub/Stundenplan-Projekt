@@ -4,7 +4,7 @@ import { NotFoundPage } from './pages/NotFoundPage';
 import { PlaceholderPage } from './pages/PlaceholderPage';
 
 //routeObject ist der type einzelnen Route
-export const Routes: RouteObject[] = [
+export const routes: RouteObject[] = [
   //startseite würde auf Adminseite geleitet.
   //replace ersetz den Eintrag im Browserverlauf, sonst führt Züruck in eine endlossschleife.
   { path: '/', element: <Navigate to="/admin" replace /> },
@@ -86,4 +86,4 @@ export const Routes: RouteObject[] = [
   { path: '*', element: <NotFoundPage /> },
 ];
 
-export const router = createBrowserRouter(Routes);
+export const router = createBrowserRouter(routes);
