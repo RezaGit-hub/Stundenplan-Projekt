@@ -1,0 +1,21 @@
+.list {
+  display: flex;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}
+
+/* >> "li + li": jedes li, das direkt auf ein anderes li folgt, also alle außer dem ersten.
+   >> ::before fügt vor dem Inhalt das Trennzeichen ein, ohne es ins HTML zu schreiben. */
+.list li + li::before {
+  content: '›';
+  margin: 0 var(--space-2);
+}
+
+.current {
+  color: var(--color-text);
+  font-weight: var(--weight-medium);
+}

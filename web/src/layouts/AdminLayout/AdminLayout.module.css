@@ -1,0 +1,25 @@
+.shell {
+  display: grid;
+  grid-template-columns: 240px 1fr; /* >> feste Menü-Spalte, der Rest gehört dem Inhalt */
+  min-height: 100vh;
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  /* >> Ohne min-width: 0 würde eine breite Tabelle die Spalte sprengen, weil Grid-Elemente
+     >> standardmäßig nie schmaler als ihr Inhalt werden. Mit 0 greift das Scrollen
+     >> in der DataTable. */
+  min-width: 0;
+}
+
+.topbar {
+  padding: var(--space-4) var(--space-8);
+  background: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.content {
+  flex: 1;
+  padding: var(--space-8);
+}
